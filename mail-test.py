@@ -5,9 +5,9 @@ from email.message import EmailMessage
 SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 587
 
-email = input("Seu email: ")
+email = 
 # Recomenda-se não deixar a senha exposta no código por segurança
-password = input("Sua senha (ou App Password): ")
+password = 
 receiveremail = input("Quem irá receber o email: ")
 
 subject = input("Assunto: ")
@@ -20,6 +20,11 @@ msg['From'] = email
 msg['To'] = receiveremail
 msg.set_content(body)
 
+def menu():
+    print("Escolha qual formato deseja: ")
+    print("1) Laboral")    
+    print("2) Reunião com o RH")
+    print("3) Promoção")    
 try:
     with smtplib.SMTP(SMTP_SERVER, SMTP_PORT) as server:
         server.starttls()  # Segurança TLS
