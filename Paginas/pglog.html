@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fazer login nas Contas do Google</title>
+    <style>
+        body {
+            font-family: 'Roboto', arial, sans-serif;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .login-box {
+            border: 1px solid #dadce0;
+            border-radius: 8px;
+            padding: 48px 40px 36px;
+            width: 450px;
+            text-align: center;
+        }
+        .logo {
+            width: 75px;
+            margin-bottom: 10px;
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 8px;
+            color: #202124;
+        }
+        p {
+            font-size: 16px;
+            margin-bottom: 40px;
+            color: #202124;
+        }
+        .input-group {
+            margin-bottom: 24px;
+            text-align: left;
+        }
+        input[type="email"] {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1px solid #dadce0;
+            border-radius: 4px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+        input[type="email"]:focus {
+            outline: none;
+            border: 2px solid #1a73e8;
+            padding: 12px 14px;
+        }
+        .forgot-email {
+            color: #1a73e8;
+            font-weight: 500;
+            text-decoration: none;
+            font-size: 14px;
+            display: inline-block;
+            margin-top: 9px;
+        }
+        .footer-buttons {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 40px;
+        }
+        .create-account {
+            color: #1a73e8;
+            font-weight: 500;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .btn-next {
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 4px;
+            font-weight: 500;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .btn-next:hover {
+            background-color: #1b66c9;
+            box-shadow: 0 1px 2px 0 rgba(60,64,67,0.302), 0 1px 3px 1px rgba(60,64,67,0.149);
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google" class="logo">
+        <h1>Fazer login</h1>
+        <p>Ir para o Gmail</p>
+        
+        <form id="loginForm" action="#" method="POST">
+            <div class="input-group">
+                <input type="email" id="identifier" placeholder="E-mail ou telefone" required>
+                <a href="#" class="forgot-email">Esqueceu seu e-mail?</a>
+            </div>
+
+            <div style="text-align: left; font-size: 14px; color: #5f6368; margin-bottom: 40px;">
+                Não está no seu computador? Use o modo de navegação privada para fazer login. <a href="#" style="color: #1a73e8; text-decoration: none; font-weight: 500;">Saiba mais</a>
+            </div>
+
+            <div class="footer-buttons">
+                <a href="#" class="create-account">Criar conta</a>
+                <button type="button" class="btn-next" onclick="alert('Dados capturados: ' + document.getElementById('identifier').value)">Próxima</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

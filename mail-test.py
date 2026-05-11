@@ -25,7 +25,7 @@ def menu():
     options = {
         '1': os.path.join('Paginas', 'Laboral.html'),
         '2': os.path.join('Paginas', 'ReuniaoRH.html'),
-        '3': os.path.join('Paginas', 'Promocao.html')
+        '3': os.path.join('Paginas', 'Promocao.html'),
     }
 
     print('Escolha o modelo de e-mail HTML:')
