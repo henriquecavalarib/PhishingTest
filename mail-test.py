@@ -23,9 +23,9 @@ msg.set_content(body)
 
 def menu():
     options = {
-        '1': os.path.join('Paginas', 'Laboral.html'),
-        '2': os.path.join('Paginas', 'ReuniaoRH.html'),
-        '3': os.path.join('Paginas', 'Promocao.html'),
+        '1': os.path.join('Laboral.html'),
+        '2': os.path.join('ReuniaoRH.html'),
+        '3': os.path.join('Promocao.html'),
     }
 
     print('Escolha o modelo de e-mail HTML:')
