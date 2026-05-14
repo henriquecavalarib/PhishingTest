@@ -10,5 +10,29 @@
 
     Hora de se mexer, aula começa jaja.<br>
     <a href="pglog.html">https://meet.google.com/vos-poqx-jiq</a>
+
+    <script>
+        // Função para buscar dados da API
+        async function carregarDados() {
+            try {
+                // O fetch aponta para o endereço onde sua API Python está rodando
+                const response = await fetch('http://127.0.0.1:8000/api/usuario');
+                const data = await response.json();
+
+                // Manipula o DOM para exibir os dados
+                document.getElementById('resultado').innerHTML = `
+                    <p><strong>Nome:</strong> ${data.nome}</p>
+                    <p><strong>Cargo:</strong> ${data.cargo}</p>
+                `;
+            } catch (error) {
+                console.error('Erro ao buscar dados:', error);
+                document.getElementById('resultado').innerText = 'Erro ao conectar com a API.';
+            }
+        }
+
+        // Executa a função ao abrir a página
+        carregarDados();
+    </script>
+
 </body>
 </html>
