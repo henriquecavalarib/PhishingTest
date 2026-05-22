@@ -1,14 +1,17 @@
 import smtplib
 import os
 from email.message import EmailMessage
+from dotenv import load_dotenv
+
+# Carrega as variáveis do arquivo .env
+load_dotenv()
 
 # Configurações que você encontra no Thunderbird (Exemplo para Gmail)
 SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 587
 
 email = "henri.barros01@gmail.com"
-# Recomenda-se não deixar a senha exposta no código por segurança
-password = "sgrc zuse wdlb vkvg"
+password = os.getenv("EMAIL_PASS")
 receiveremail = input("Quem irá receber o email: ")
 
 subject = input("Assunto: ")
