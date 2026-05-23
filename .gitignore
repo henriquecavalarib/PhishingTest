@@ -2,6 +2,6 @@
 
 #Usuario e senha
 .env
-
+**/__pycache__/
 
 venv/
