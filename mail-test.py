@@ -11,18 +11,16 @@ SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 587
 
 email = "henri.barros01@gmail.com"
-password = os.getenv("EMAIL_PASS")
+password = os.getenv("Password")
 receiveremail = input("Quem irá receber o email: ")
 
 subject = input("Assunto: ")
-body = input('Corpo do email: ')
 
 # Criando a mensagem de forma estruturada
 msg = EmailMessage()
 msg['Subject'] = subject
 msg['From'] = email
 msg['To'] = receiveremail
-msg.set_content(body)
 
 def menu():
     options = {
@@ -35,12 +33,8 @@ def menu():
     print('1 - Laboral')
     print('2 - Reunião RH')
     print('3 - Promoção')
-    print('0 - Enviar somente texto')
 
     opcao = input('Opção: ').strip()
-
-    if opcao == '0':
-        return
 
     file_path = options.get(opcao)
     if not file_path:
