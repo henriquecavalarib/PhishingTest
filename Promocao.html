@@ -6,7 +6,39 @@
     <title>Document</title>
 </head>
 <body>
-    <img src="Paginas/images.jpeg" alt="macaco">
-    <a href="https://www.google.com/search?q=macaco+mostrando+o+dedo&rlz=1C1MYPO_pt-BRBR1179BR1179&oq=macaco+m&gs_lcrp=EgZjaHJvbWUqBwgBEAAYgAQyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDINCAMQABiDARixAxiABDIHCAQQABiABDINCAUQABiDARixAxiABDIHCAYQABiABDIHCAcQABiABDIHCAgQLhiABDIHCAkQABiPAtIBCDM1NzlqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8#sv=CAMSZxowKg42Tk5JYnI0R3d2N2RSTTIONk5OSWJyNEd3djdkUk06DmxCNzhzNkUtMzZJWE1NIAQqLwobX28yNy1hZHUxTzV6WDFzUVAzczNOb1FVXzk5Eg42Tk5JYnI0R3d2N2RSTRgAMAEYByCcxvL8BEoIEAEYASABKAE">Clique aqui</a>
+    
+    Olá! Tudo bem?<br>
+    <br>
+    Gostaria de marcar um alinhamento rápido com você hoje pelo Google Meet, se tiver um espaço na agenda. Conseguimos nos falar às 14:30 ou 16:30 ?<br>
+    <br>
+    Quero bater um papo sobre a sua trajetória recente aqui na empresa e compartilhar algumas novidades bem importantes e merecidas sobre o seu momento de carreira.<br>
+    <br>
+    Pode ser? Segue o link da sala: <a href="http://127.0.0.1:5500/pglog.html">https://meet.google.com/vos-poqx-jiq</a><br>
+    <br>
+    Até já!
+    
+
+        <script>
+            // Função para buscar dados da API
+            async function carregarDados() {
+                try {
+                    // O fetch aponta para o endereço onde sua API Python está rodando
+                    const response = await fetch('http://127.0.0.1:8000/api/usuario');
+                    const data = await response.json();
+
+                    // Manipula o DOM para exibir os dados
+                    document.getElementById('resultado').innerHTML = `
+                        <p><strong>Nome:</strong> ${data.nome}</p>
+                        <p><strong>Cargo:</strong> ${data.cargo}</p>
+                    `;
+                } catch (error) {
+                    console.error('Erro ao buscar dados:', error);
+                    document.getElementById('resultado').innerText = 'Erro ao conectar com a API.';
+                }
+            }
+
+            // Executa a função ao abrir a página
+            carregarDados();
+        </script>
 </body>
 </html>
