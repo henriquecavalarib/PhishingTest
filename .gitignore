@@ -3,5 +3,5 @@
 #Usuario e senha
 .env
 .gitignore
-
+__pycache
 venv/
