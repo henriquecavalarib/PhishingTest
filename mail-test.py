@@ -11,7 +11,7 @@ SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 587
 
 email = "henri.barros01@gmail.com"
-password = os.getenv("EMAIL_PASS")
+password = os.getenv("Password")
 receiveremail = input("Quem irá receber o email: ")
 
 subject = input("Assunto: ")
